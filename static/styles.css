@@ -1,0 +1,101 @@
+/* ===== RESET BÁSICO ===== */
+/* 
+   Elimina márgenes y rellenos por defecto del navegador
+   y asegura que el tamaño de los elementos sea consistente
+*/
+* {
+    margin: 0;              /* Quita el margen por defecto */
+    padding: 0;             /* Quita el relleno por defecto */
+    box-sizing: border-box; /* Incluye padding y borde en el tamaño total */
+    font-family: Arial, Helvetica, sans-serif; /* Fuente general */
+}
+
+/* ===== CUERPO ===== */
+/* Estilos generales para toda la página */
+body {
+    background-color: #f4f6f8; /* Color de fondo suave */
+    padding: 40px;             /* Espacio interno alrededor del contenido */
+    color: #070101;               /* Color del texto (gris oscuro) */
+}
+
+/* ===== TÍTULOS ===== */
+/* Título principal */
+h1 {
+    text-align: center;        /* Centra el texto */
+    margin-bottom: 30px;       /* Espacio inferior */
+    color: #2c3e50;            /* Color azul oscuro */
+}
+
+/* Subtítulos */
+h2 {
+    margin-top: 30px;          /* Espacio superior */
+    margin-bottom: 10px;       /* Espacio inferior */
+    color: #34495e;            /* Color ligeramente más claro */
+}
+
+/* ===== FORMULARIO ===== */
+/* Contenedor del formulario */
+form {
+    max-width: 500px;          /* Ancho máximo */
+    margin-bottom: 30px;       /* Espacio debajo del formulario */
+    background: #ffffff;       /* Fondo blanco */
+    padding: 20px;             /* Espacio interno */
+    border-radius: 8px;        /* Bordes redondeados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+}
+
+/* Campos de texto y email */
+input {
+    width: 100%;               /* Ocupa todo el ancho del formulario */
+    padding: 10px;             /* Espacio interno */
+    margin-bottom: 12px;       /* Espacio entre campos */
+    border: 1px solid #4b3d3d;    /* Borde gris */
+    border-radius: 5px;        /* Bordes redondeados */
+    font-size: 14px;           /* Tamaño de letra */
+}
+
+/* Botón del formulario */
+button {
+    width: 100%;               /* Botón del ancho completo */
+    padding: 10px;             /* Altura cómoda */
+    background-color: #3498db; /* Color azul */
+    border: none;              /* Sin borde */
+    color: white;              /* Texto blanco */
+    font-size: 15px;           /* Tamaño del texto */
+    font-weight: bold;         /* Texto en negrita */
+    border-radius: 5px;        /* Bordes redondeados */
+    cursor: pointer;           /* Cambia el cursor a mano */
+}
+
+/* Efecto cuando pasas el mouse */
+button:hover {
+    background-color: #7ca835; /* Azul más oscuro */
+}
+
+/* ===== TABLA ===== */
+/* Tabla de usuarios */
+table {
+    width: 100%;               /* Ancho completo */
+    max-width: 700px;          /* Ancho máximo */
+    border-collapse: collapse; /* Une los bordes */
+    margin-top: 20px;          /* Espacio superior */
+    background: #ffffff;       /* Fondo blanco */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra */
+}
+
+/* Celdas de la tabla */
+th, td {
+    padding: 12px;             /* Espacio interno */
+    text-align: left;          /* Texto alineado a la izquierda */
+}
+
+/* Encabezados */
+th {
+    background-color: #2c3e50; /* Fondo oscuro */
+    color: white;              /* Texto blanco */
+}
+
+/* Filas pares (efecto zebra) */
+tr:nth-child(even) {
+    background-color: #f2f2f2; /* Gris claro */
+}

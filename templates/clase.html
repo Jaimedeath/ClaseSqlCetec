@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- Indica que este archivo es un documento HTML5 -->
+
+<html lang="es">
+<!-- Define que el contenido de la página está en español -->
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Permite usar letras con acentos, ñ y caracteres especiales -->
+
+    <title>CRUD Usuarios</title>
+    <!-- Texto que aparece en la pestaña del navegador -->
+
+    <!-- Conecta el archivo CSS usando Flask -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+<body>
+
+    <!-- Título principal que se ve en la página -->
+    <h1>CRUD de Usuarios</h1>
+
+    <!-- ================= CREAR USUARIO ================= -->
+    <h2>Crear usuario</h2>
+    <!-- Sección donde se registran nuevos usuarios -->
+
+    <form action="/guardar" method="POST">
+        <!-- 
+        Formulario:
+        - action="/guardar" indica a dónde se envían los datos
+        - method="POST" indica que se envían datos (no se muestran en la URL)
+        -->
+
+        <input type="text" name="nombre" placeholder="Nombre" required>
+        <!-- 
+        Campo para escribir el nombre del usuario
+        required obliga a que no esté vacío
+        -->
+
+        <input type="email" name="correo" placeholder="Correo" required>
+        <!-- 
+        Campo para escribir el correo
+        type="email" valida que tenga formato de correo
+        -->
+
+        <button type="submit">Guardar</button>
+        <!-- Botón que envía el formulario -->
+    </form>
+
+    <!-- ================= MOSTRAR USUARIOS ================= -->
+    <h2>Usuarios registrados</h2>
+    <!-- Sección donde se muestran los usuarios guardados -->
+
+    <table border="1">
+        <!-- Tabla para mostrar los datos -->
+
+        <tr>
+            <!-- Fila de encabezados -->
+            <th>Nombre</th>
+            <th>Correo</th>
+        </tr>
+
+        {% for u in usuarios %}
+        <!-- 
+        Ciclo de Jinja (motor de plantillas de Flask)
+        Recorre la lista "usuarios" enviada desde Python
+        Cada u representa un usuario
+        -->
+
+        <tr>
+            <!-- Fila para un usuario -->
+            <td>{{ u[0] }}</td>
+            <!-- Muestra el nombre del usuario -->
+
+            <td>{{ u[1] }}</td>
+            <!-- Muestra el correo del usuario -->
+        </tr>
+
+        {% endfor %}
+        <!-- Fin del ciclo -->
+    </table>
+
+</body>
+</html>
